@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title> Results </title>
+        <style>
+
+            /* These styles apply to the entire page */
+            body{margin:5 15px; /* Rempoves default margin*/
+            font-family: Arial, Helvetica, sans-serif; /* Changes default font */
+            color: #333;    /*Default text colour*/
+            background-color:  rgb(95, 172, 244); } /* Sets Background Color */
+            /*background: url("https://static.toiimg.com/thumb/msid-99871089,imgsize-35860,width-400,resizemode-4/99871089.jpg") center;  */
+            
+            header{ color:white; 
+                    padding:25px; 
+                    text-align: center; 
+                    background-color: rgb(3, 38, 81);}
+            
+            header h1{font-size: 50px; animation: glow 1.5s infinite alternate;}
+            @keyframes glow {
+            from { text-shadow: 0 0 5px #fff, 0 0 10px #ff0; }
+            to   { text-shadow: 0 0 10px #0ff, 0 0 20px #0f0; }
+            }
+
+            header h2{font-size: 14px; margin-top: 0;}
+            
+            nav.first {background: #34495e; 
+                display: flex;      /* Flexbox used for horizontal layout */
+                justify-content: center;    /* Centers item horizontally */
+                padding: 10px;}
+
+            nav.first a{ color: white;
+                    text-decoration: none;  /* Removes underline  */
+                    font-weight: bold;      /* Bolds the text  */
+                    margin: 0 75px;}        /*space out links  */
+                       
+            nav.first a:hover{ color:#f39c12 ;}  /* hover effect link color */
+            
+            nav.second {background: #1607e4;
+                        display: flex;}
+                       
+            nav.second a {color: white; 
+                         margin-top: 10px;
+                         padding: 5px;
+                         text-align: center;
+                         cursor: pointer;}
+
+            table{
+                width:100%;     /*table width*/
+                border-collapse: collapse;  /*merges table borders  */
+                margin-top: 20px;
+            }
+
+            th,td{padding: 10 px;
+                    text-align: center;}
+                
+            th{background: #2c3e50;     /*Header Styling  */
+                    color:white;}
+      
+        </style>
+    </head>
+
+    <body>
+        <header>
+        <h1> Kendriya Vidyala Sangathan</h1>
+        <h2> An autonomos School under Ministry of Education</h2>
+        </header>
+
+        <nav class = "first">
+            <a href="myschool1.html"> Home </a>
+            <a href="results.html">Results</a>
+            <a href="admission.html"> Admissions</a>
+            <a href="#"> Teachers</a>
+            <a href="#"> Gallery</a>
+            <a href="#">Library</a>
+        </nav>
+
+        <nav class = "second">
+            <marquee onmouseover="this.stop();" onmouseout="this.start();">  
+                <a href="admission.html"> 
+                    <mark>NEW</mark> : Admissions for next Annual Year (2026-27) Open now 
+                </a>
+            </marquee>
+        </nav>
+
+        <!--Table used to Structure data-->
+        <h2> Students Records</h2>
+        <table border="1">
+            <thread>
+                <tr>
+                    <th>Roll number</th>
+                    <th> Name </th>
+                    <th> Performance</th>
+                </tr>
+            </thread>
+            <tbody>
+                <tr>
+                    <td> 1</td>
+                    <td> Prashant</td>
+                    <td> 80</td>
+                </tr>
+                <tr>
+                    <td> 2</td>
+                    <td> Punit</td>
+                    <td> 85</td>
+                </tr>
+                <tr>
+                    <td> 3</td>
+                    <td> Pravin</td>
+                    <td> 88</td>
+                </tr>
+            </tbody>
+        </table>
+    
+     </body>

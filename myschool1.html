@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title> Kendriya Vidyalaya</title>
+        <style>
+
+            /* These styles apply to the entire page */
+            body{margin:5 15px; /* Removes default margin*/
+            font-family: Arial, Helvetica, sans-serif; /* Changes default font */
+            color: #333;    /*Default text colour*/
+            background-color:  rgb(95, 172, 244); } /* Sets Background Color */
+            /*background: url("https://static.toiimg.com/thumb/msid-99871089,imgsize-35860,width-400,resizemode-4/99871089.jpg") center;  */
+            
+            header{ color:white; 
+                    padding:25px; 
+                    text-align: center; 
+                    background-color: rgb(3, 38, 81);}
+            
+            header h1{font-size: 50px; animation: glow 1.5s infinite alternate;}
+            @keyframes glow {
+            from { text-shadow: 0 0 5px #fff, 0 0 10px #ff0; }
+            to   { text-shadow: 0 0 10px #0ff, 0 0 20px #0f0; }
+            }
+
+            header h2{font-size: 14px; margin-top: 0; cursor: pointer;}
+            
+            nav.first {background: #34495e; 
+                display: flex;      /* Flexbox used for horizontal layout */
+                justify-content: center;    /* Centers item horizontally */
+                padding: 10px;}
+
+            nav.first a{ color: white;
+                    text-decoration: none;  /* Removes underline  */
+                    font-weight: bold;      /* Bolds the text  */
+                    margin: 0 75px;}        /*space out links  */
+                       
+            nav.first a:hover{ color:#f39c12 ;}  /* hover effect link color */
+
+            nav.second {background: #1607e4;
+                        display: flex;}
+                       
+            nav.second a {color: white; 
+                         margin-top: 10px;
+                         padding: 5px;
+                         text-align: center;
+                         cursor: pointer;}
+
+            .groot{ 
+                    background: url("https://pbs.twimg.com/media/GTUMPyYaYAAr-wD?format=jpg&name=4096x4096")
+                                center/cover;
+                    color: rgb(241, 245, 243);
+                    text-align: center; 
+                    padding: 100px; }    
+                
+            .groot h1{font-size: 48px; text-shadow: 2px, 2px, 5px, red;
+            margin-bottom: 5px;}
+            .groot p{animation: glow 1.5s infinite alternate; margin-top: 0;}
+
+             @keyframes glow {
+            from { text-shadow: 0 0 5px #fff, 0 0 10px #ff0; }
+            to   { text-shadow: 0 0 10px #0ff, 0 0 20px #0f0; }
+        }
+
+            .groot button{ padding: 10px;
+                            background: #f39c12;
+                            border: none;
+                            color: white;
+                            cursor: pointer;
+                            transition: background 0.3s;}
+            
+            .groot button:hover{background: #e67e22;}
+
+            .facilities{
+                display: grid;      /* CSS Grid for equal columns */
+                grid-template-columns: repeat(3, 1fr);  /* 3 equal columns */
+                gap:15px;           /* Space between grid items */
+                margin: 20px 0px;     /* margin space */
+              
+            }
+
+            .card{
+                background: #56f175;
+                padding: 15px;
+                border-radius: 10px;
+                text-align: center;
+                transition: transform 0.3s;
+            }
+
+            .card:hover{transform:scale(1.050);}     /* Card zooms on hover */
+
+            .lists{
+                    display:flex;
+                    justify-content: space-evenly;
+                    margin: 30px 0 0;
+            }
+
+          
+
+            aside{background: #3874f5;
+                padding: 15px;
+                margin-top: 30px;
+                border-left: 4px solid #3498db;} /* border-left is for changes of left border */
+
+            details{color : white;
+                    font-size: 20px;
+                    font-weight: bold; 
+                    font-family: verdana;}
+            
+            details summary:hover{ background:#09a19c;
+                                    cursor: pointer;
+                                    transition: background 0.5s;}
+
+            details ul li:hover{background:#800be7;
+                             cursor: pointer;
+                             transition: background 0.5s;}
+                            
+            details address{margin: 15px 75px;  
+                            position: fixed;
+                            color: #1607e4;}
+                        
+            details:hover{transform:scale(1.050)} 
+
+          
+        </style>
+    </head>
+
+    <body>
+        <header>
+        <h1> Kendriya Vidyala Sangathan</h1>
+        <h2> An autonomos School under Ministry of Education</h2>
+        </header>
+
+           <nav class = "first">
+            <a href="myschool1.html"> Home </a>
+            <a href="results.html">Results</a>
+            <a href="admission.html"> Admissions</a>
+            <a href="#"> Teachers</a>
+            <a href="#"> Gallery</a>
+            <a href="#">Library</a>
+        </nav>
+
+        <nav class = "second">
+            <marquee onmouseover="this.stop();" onmouseout="this.start();">  
+                <a href="admission.html"> 
+                    <mark>NEW</mark> : Admissions for next Annual Year (2026-27) Open now 
+                </a>
+            </marquee>
+        </nav>
+
+
+        <section class="groot"> <!--Section is used to Group Contents-->
+            <h1><marquee> Welcome Students </marquee></h1>
+            <p> Explore academics, sports and activities  </p>
+            <a href="admission.html"> <button> Get Started </button></a>  <!--It is used to create Buttons-->
+        </section>
+
+        <div class="facilities">
+            <div class="card">
+                <h3> Library </h3>
+                <p> Thousands of EBooks</p>
+            </div>
+            <div class="card">
+                <h3> Sports</h3>
+                <p> Indoor and Outdoor Facilities</p>
+            </div>
+            <div class="card">
+                <h3> Computer Lab</h3>
+                <p> Modern IT Labs for coding and AIML </p>
+            </div>
+        </div>
+
+        <div class="lists">
+            <div>
+                <h3> Subjects Offered</h3>
+                <ul> 
+                    <li> Maths</li>
+                    <li> Science</li>
+                    <li> Social</li>
+                </ul>
+            </div>
+            <div>
+                <h3> Top 3 rules</h3>
+                <ol> 
+                    <li> Be on Time</li>
+                    <li> Always respect elders</li>
+                    <li> Don't cheat</li>
+                </ol>
+            </div>
+        </div>
+
+         <a href="results.html"> <h2>Students Records</h2></a>
+
+        <aside>
+            <h3> Notice Board</h3>
+            <p>Annual Day will be held on 31st December</p>
+        </aside>
+
+
+        
+        <div style="display: flex;height: 200px; margin: 20px; justify-content: space-evenly;">
+        <details>
+        <summary> Know Our School </summary>
+        <ul>
+            <li> Education</li>
+            <li> Sports</li>
+            <li> Labs</li>
+            <li> Celebrations</li>
+            <li> NCC/ NSS</li>
+            <li> Excursions & Internship Facilities</li>
+        </ul>
+        </details>
+
+        <details>
+            <summary>Address</summary>
+            <p> Opp to Hanuman Chowk, <br> Near PW Office <br> Jam Nagar <br> Gujarat - 361150</p>
+            Email: KendriyaVidyalaya@gmail.com
+        </details>
+        </div>
+
+    </body>
